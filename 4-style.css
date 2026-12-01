@@ -1,0 +1,24 @@
+:root{--bg:#141112;--card:#1d1a1b;--ink:#f4efe9;--mute:#b5aaa3;--acc:#ff8a3d;--line:#352f30}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+main{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+h1{font-size:1.7rem;line-height:1.3;margin:12px 0 4px}h2{font-size:1.2rem;margin:4px 0 12px}
+.fact{color:var(--acc);font-weight:600;margin:0 0 8px}.intro,.mute{color:var(--mute)}
+img.hero{width:100%;border-radius:16px;display:block;margin:12px 0 4px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.badges span{padding:6px 14px;border-radius:999px;background:var(--card);color:var(--acc);font-weight:600;font-size:.9rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:16px 0}
+.lbl{color:var(--acc);font-size:.85rem;font-weight:700}
+.choices{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 14px}
+button.c,a.c,button.q{min-height:44px;padding:8px 16px;border-radius:12px;border:1px solid var(--line);background:#272223;color:var(--ink);font:inherit;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+button.sel{background:var(--acc);color:#1d1a1b;border-color:var(--acc);font-weight:700}
+.row{padding:10px 0;border-top:1px solid var(--line)}.row:first-child{border-top:0}.row b{display:block}.row span{color:var(--mute)}
+.vids{display:flex;flex-direction:column;gap:8px}.vids a{width:100%}
+label.s{display:block;margin:10px 0}input[type=range]{width:100%;accent-color:var(--acc)}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}.facts div{background:#272223;border-radius:12px;padding:10px}.facts small{display:block;color:var(--mute)}
+.warn{border:1px solid var(--acc);border-radius:12px;padding:10px;margin:8px 0}
+ul,ol{padding-inline-start:22px}
+.ans{margin:8px 0 12px;color:var(--mute)}button.q{width:100%;text-align:start;margin-top:8px}
+#install,#ios{position:fixed;inset-inline:12px;bottom:12px;z-index:9;background:var(--acc);color:#1d1a1b;border-radius:14px;padding:12px;display:flex;gap:8px;align-items:center;font-weight:600}
+#install span{flex:1}#install button,#ios button{min-height:40px;border:0;border-radius:10px;padding:0 14px;font:inherit;background:#1d1a1b;color:var(--ink)}
+.end{text-align:center;color:var(--mute);margin-top:24px}
+[hidden]{display:none!important}
